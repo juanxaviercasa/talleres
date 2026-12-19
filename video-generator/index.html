@@ -3,74 +3,92 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Video Generator · Talleres Sistema Zénit</title>
+    <title>Video Generator · 6 Motores Locales para Matemáticas y Ciencias · Sistema Zénit</title>
     <meta
       name="description"
-      content="Crea videos de matemáticas y ciencias con precisión real usando SymPy, LaTeX y Manim en tu propia PC, sin errores de IA genérica y desde una interfaz visual fácil."
+      content="Instala en dos clics tu propia fábrica local de videos de Matemáticas y Ciencias con SymPy, LaTeX, ManimCE y Edge TTS. Interfaz visual en localhost, cero errores de IA genérica y compatible con IAs gratuitas."
     />
     <meta property="og:title" content="Video Generator · 6 Motores Locales · Sistema Zénit" />
-    <meta property="og:description" content="Fábrica de videos de matemáticas y ciencias con SymPy, LaTeX, ManimCE y Edge TTS en tu propia PC." />
+    <meta property="og:description" content="Deja de pelear con IAs genéricas que inventan pasos y deforman fórmulas. Domina 6 motores calibrados en tu propia PC." />
+    <meta property="og:image" content="https://talleres.sistemazenit.com/video-generator/assets/art_astrolabe.jpg" />
     <meta property="og:url" content="https://talleres.sistemazenit.com/video-generator/" />
     <meta property="og:type" content="website" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
-      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap"
+      href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap"
       rel="stylesheet"
     />
     <link rel="stylesheet" href="./styles.css" />
   </head>
   <body>
-    <header class="topbar">
-      <div class="container nav-inner">
+    <div class="grain" aria-hidden="true"></div>
+    <div class="grid-veil" aria-hidden="true"></div>
+
+    <!-- HEADER -->
+    <header class="nav">
+      <div class="wrap nav-row">
         <a href="../" class="brand" title="Volver al catálogo de talleres">
-          <span class="brand-mark">∑</span>
-          <span class="brand-text">
+          <span class="brand-glyph" aria-hidden="true">∑</span>
+          <span class="brand-copy">
             <strong>Sistema Zénit</strong>
-            <small>← Todos los talleres</small>
+            <span>← Todos los talleres</span>
           </span>
         </a>
-        <nav class="nav-links">
-          <a href="#motores">Los 6 Motores</a>
-          <a href="#como-funciona">Cómo funciona</a>
-          <a href="#incluye">Qué incluye</a>
-          <a href="#faq">FAQ</a>
+        <nav class="nav-links" aria-label="Secciones">
+          <a href="#motores">Los 6 motores</a>
+          <a href="#diferencia">Por qué funciona</a>
+          <a href="#flujo">Cómo lo usas</a>
+          <a href="#faq">Preguntas</a>
         </nav>
-        <a href="#inscripcion" class="btn btn-sm btn-gold">Reservar Cupo</a>
+        <a href="#inscripcion" class="cta-pill">Reservar cupo</a>
       </div>
     </header>
 
-    <main id="inicio">
-      <!-- HERO -->
-      <section class="hero">
-        <div class="hero-glow hero-glow-a"></div>
-        <div class="hero-glow hero-glow-b"></div>
-        <div class="container hero-grid">
+    <main>
+      <!-- HERO: CINEMATIC DARK EDITORIAL + LIVE VIDEO STAGE -->
+      <section class="hero" id="inicio">
+        <div class="hero-backdrop" aria-hidden="true">
+          <img src="./assets/art_astrolabe.jpg" alt="" class="hero-art-bg" />
+          <div class="hero-scrim"></div>
+        </div>
+
+        <div class="wrap hero-grid">
           <div class="hero-copy">
-            <span class="eyebrow">Especializado 100 % en Matemáticas y Ciencias</span>
+            <span class="kicker"><i></i>Taller práctico especializado en Matemáticas y Ciencias</span>
             <h1>
-              Deja de pelear con IAs genéricas que
-              <span class="accent-gold">inventan pasos</span> y
-              <span class="accent-cyan">deforman fórmulas</span>.
+              Deja de corregir IAs genéricas que <em>inventan pasos</em> y deforman tus fórmulas.
             </h1>
             <p class="lead">
-              Domina en vivo los <strong>6 motores locales perfeccionados</strong> con SymPy,
-              LaTeX, ManimCE y Edge TTS. Funciona en tu propia PC con
-              <strong>2 clics</strong>, pantalla visual tipo web y compatible con IAs gratuitas.
+              Instala en tu propia PC los <strong>6 motores calibrados</strong> con SymPy, LaTeX vectorial, ManimCE y Edge TTS. Arrancas desde una pantalla web clara en <code>localhost</code> con dos clics, sin mensualidades y compatible con IAs gratuitas.
             </p>
             <div class="hero-ctas">
-              <a href="#inscripcion" class="btn btn-lg btn-gold">Quiero entrar al taller</a>
-              <a href="#motores" class="btn btn-lg btn-outline">Ver los 6 videos reales</a>
+              <a
+                href="https://wa.me/51940713709?text=Hola%2C%20quiero%20reservar%20mi%20cupo%20en%20el%20Taller%20Video%20Generator%20de%20Matem%C3%A1ticas%20y%20Ciencias"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn btn-brass"
+              >
+                Reservar cupo por WhatsApp
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+              </a>
+              <a href="#motores" class="btn btn-ghost">Probar los 6 videos reales</a>
             </div>
-            <div class="trust-row">
-              <span>✓ Sin suscripciones mensuales</span>
-              <span>✓ Compatible con IA gratis</span>
-              <span>✓ 9:16 · 16:9 · 1:1</span>
+            <div class="hero-proof">
+              <div><strong>6</strong><span>motores calibrados</span></div>
+              <div><strong>0</strong><span>errores de álgebra</span></div>
+              <div><strong>3</strong><span>formatos: 9:16, 16:9, 1:1</span></div>
+              <div><strong>4</strong><span>redes con copy listo</span></div>
             </div>
           </div>
 
-          <div class="hero-showcase">
-            <div class="phone-frame">
+          <div class="hero-stage">
+            <div class="device-aura" aria-hidden="true"></div>
+            <div class="device-card">
+              <div class="device-top">
+                <span class="live-chip"><i></i>Motor 5 en vivo</span>
+                <span class="res-chip">1080 × 1920</span>
+              </div>
               <video
                 src="./assets/motor5_admision_uni.mp4"
                 poster="./assets/motor5_admision_uni.jpg"
@@ -78,138 +96,116 @@
                 playsinline
                 muted
                 loop
+                preload="metadata"
               ></video>
-              <div class="phone-caption">Demo real · Motor 5 · Solucionario de Admisión Vivid</div>
+              <div class="device-foot">
+                <strong>IEN UNI 2027-I · RM P02</strong>
+                <span>Enunciado gigante inicial + pausa 3-2-1 + acople superior</span>
+              </div>
             </div>
           </div>
         </div>
       </section>
 
-      <!-- COMPARATIVA DE VALOR -->
-      <section class="section section-alt">
-        <div class="container">
-          <div class="section-head">
-            <span class="eyebrow">Por qué este taller es diferente</span>
-            <h2>No te vendemos teoría suelta. Te entregamos la fábrica calibrada.</h2>
-          </div>
-          <div class="compare-grid">
-            <article class="compare-card bad">
-              <h3>Cursos genéricos de IA</h3>
-              <ul>
-                <li>✕ Te dan prompts vagos y te toca arreglar los errores.</li>
-                <li>✕ Fórmulas cortadas, signos falsos o texto ilegible en celular.</li>
-                <li>✕ No respetan zonas seguras de TikTok, Reels o Shorts.</li>
-                <li>✕ Te atan a pagar 3 o 4 herramientas en dólares cada mes.</li>
-              </ul>
-            </article>
-            <article class="compare-card good">
-              <h3>Taller Zénit · 6 Motores Locales</h3>
-              <ul>
-                <li>✓ Validación matemática con SymPy + render vectorial LaTeX/Manim.</li>
-                <li>✓ Vista gigante inicial en problemas con gráficos + pausas reales.</li>
-                <li>✓ Copys automáticos para TikTok, Instagram, YouTube y Facebook.</li>
-                <li>✓ Arranca en <code>localhost</code> con doble clic (<code>2-Abrir-Estudio.bat</code>).</li>
-              </ul>
-            </article>
-          </div>
+      <!-- MARQUEE -->
+      <div class="marquee" aria-hidden="true">
+        <div class="marquee-track">
+          <span>SymPy Verificado</span><i></i>
+          <span>LaTeX Vectorial</span><i></i>
+          <span>ManimCE 0.22</span><i></i>
+          <span>Edge TTS Neural</span><i></i>
+          <span>Google Flow 2K</span><i></i>
+          <span>HyperFrames</span><i></i>
+          <span>Antigravity Free</span><i></i>
+          <span>GitHub Copilot Free</span><i></i>
+          <span>Ollama Llama / Qwen</span><i></i>
+          <span>OpenRouter :free</span><i></i>
+          <span>SymPy Verificado</span><i></i>
+          <span>LaTeX Vectorial</span><i></i>
+          <span>ManimCE 0.22</span><i></i>
+          <span>Edge TTS Neural</span><i></i>
+          <span>Google Flow 2K</span><i></i>
+          <span>HyperFrames</span><i></i>
+          <span>Antigravity Free</span><i></i>
+          <span>GitHub Copilot Free</span><i></i>
+          <span>Ollama Llama / Qwen</span><i></i>
+          <span>OpenRouter :free</span><i></i>
         </div>
-      </section>
+      </div>
 
-      <!-- LOS 6 MOTORES CON DEMOS REALES -->
-      <section id="motores" class="section">
-        <div class="container">
-          <div class="section-head">
-            <span class="eyebrow">Demos reales incluidas en el taller</span>
-            <h2>Los 6 motores especializados que instalarás en tu PC</h2>
-            <p class="muted">
-              Pulsa reproducir en cada tarjeta para ver exactamente el resultado que produce cada motor.
-            </p>
+      <!-- INTERACTIVE 6-ENGINE CINEMA THEATER -->
+      <section id="motores" class="section wrap reveal">
+        <div class="section-head">
+          <h2>Un estudio completo. Seis motores hechos a medida.</h2>
+          <p>Selecciona cualquier motor para reproducir su demo real y ver exactamente qué produce en tu computadora.</p>
+        </div>
+
+        <div class="theater">
+          <div class="engine-list" role="tablist" aria-label="Selector de los 6 motores">
+            <button type="button" class="engine-tab is-active" role="tab" aria-selected="true" data-engine="5">
+              <span class="tab-num">05</span>
+              <span class="tab-info">
+                <strong>Solucionario de Admisión Vivid</strong>
+                <small>Vista gigante inicial + pausa 3-2-1</small>
+              </span>
+              <span class="tab-ratio">9:16</span>
+            </button>
+
+            <button type="button" class="engine-tab" role="tab" aria-selected="false" data-engine="4">
+              <span class="tab-num">04</span>
+              <span class="tab-info">
+                <strong>Mini-Doc Viral (Königsberg)</strong>
+                <small>Flow 2K + Manim + música CC0</small>
+              </span>
+              <span class="tab-ratio">9:16</span>
+            </button>
+
+            <button type="button" class="engine-tab" role="tab" aria-selected="false" data-engine="1">
+              <span class="tab-num">01</span>
+              <span class="tab-info">
+                <strong>Pizarra Adaptativa 2.2</strong>
+                <small>Foto o PDF → video verificado</small>
+              </span>
+              <span class="tab-ratio">9:16 · 16:9</span>
+            </button>
+
+            <button type="button" class="engine-tab" role="tab" aria-selected="false" data-engine="2">
+              <span class="tab-num">02</span>
+              <span class="tab-info">
+                <strong>ChatGPT / JSON Local</strong>
+                <small>Cero API keys de pago</small>
+              </span>
+              <span class="tab-ratio">All</span>
+            </button>
+
+            <button type="button" class="engine-tab" role="tab" aria-selected="false" data-engine="3">
+              <span class="tab-num">03</span>
+              <span class="tab-info">
+                <strong>Clonador Viral (5 Plantillas)</strong>
+                <small>Po-Shen Loh, M.C.D., MRU…</small>
+              </span>
+              <span class="tab-ratio">All</span>
+            </button>
+
+            <button type="button" class="engine-tab" role="tab" aria-selected="false" data-engine="6">
+              <span class="tab-num">06</span>
+              <span class="tab-info">
+                <strong>Micro-Clases Guiadas</strong>
+                <small>Teoría limpia + reto simulacro</small>
+              </span>
+              <span class="tab-ratio">9:16 · 16:9</span>
+            </button>
           </div>
 
-          <div class="engines-grid">
-            <article class="engine-card">
-              <div class="engine-media">
+          <div class="theater-stage spotlight">
+            <div class="stage-bg" aria-hidden="true">
+              <img id="stage-art" src="./assets/art_neon_bg.jpg" alt="" />
+              <div class="stage-scrim"></div>
+            </div>
+            <div class="stage-grid">
+              <div class="stage-player">
                 <video
-                  src="./assets/motor1_pizarra_adaptativa.mp4"
-                  poster="./assets/motor1_pizarra_adaptativa.jpg"
-                  controls
-                  playsinline
-                  preload="metadata"
-                ></video>
-              </div>
-              <div class="engine-body">
-                <div class="badges">
-                  <span class="badge gold">Motor 1</span>
-                  <span class="badge">9:16 · 16:9</span>
-                </div>
-                <h3>Pizarra Adaptativa 2.2</h3>
-                <p>Convierte una foto, PDF o ecuación en un video narrado validado con SymPy, manteniendo el problema siempre visible.</p>
-              </div>
-            </article>
-
-            <article class="engine-card">
-              <div class="engine-media">
-                <video
-                  src="./assets/motor2_chatgpt_json.mp4"
-                  poster="./assets/motor2_chatgpt_json.jpg"
-                  controls
-                  playsinline
-                  preload="metadata"
-                ></video>
-              </div>
-              <div class="engine-body">
-                <div class="badges">
-                  <span class="badge gold">Motor 2</span>
-                  <span class="badge">9:16 · 16:9 · 1:1</span>
-                </div>
-                <h3>ChatGPT / JSON Local (Cero API)</h3>
-                <p>Pega un <code>guion.json</code> generado en cualquier IA gratis y obtén MP4, gráficas, subtítulos SRT y portada sin pagar API Keys.</p>
-              </div>
-            </article>
-
-            <article class="engine-card">
-              <div class="engine-media">
-                <video
-                  src="./assets/motor3_clonador_viral.mp4"
-                  poster="./assets/motor3_clonador_viral.jpg"
-                  controls
-                  playsinline
-                  preload="metadata"
-                ></video>
-              </div>
-              <div class="engine-body">
-                <div class="badges">
-                  <span class="badge gold">Motor 3</span>
-                  <span class="badge">9:16 · 1:1 · 16:9</span>
-                </div>
-                <h3>Clonador Viral (5 Plantillas)</h3>
-                <p>Estructuras probadas para Po-Shen Loh, Olimpiadas, Fórmula General, MRU Ciencia y Binomio al Cuadrado.</p>
-              </div>
-            </article>
-
-            <article class="engine-card">
-              <div class="engine-media">
-                <video
-                  src="./assets/motor4_minidoc_flow.mp4"
-                  poster="./assets/motor4_minidoc_flow.jpg"
-                  controls
-                  playsinline
-                  preload="metadata"
-                ></video>
-              </div>
-              <div class="engine-body">
-                <div class="badges">
-                  <span class="badge gold">Motor 4</span>
-                  <span class="badge">9:16 · 16:9</span>
-                </div>
-                <h3>Mini-Doc Viral (Königsberg)</h3>
-                <p>Narrativa de retención con ilustraciones de Google Flow, Manim transparente, ejemplos pausados, música CC0 y reto A/B/C/D.</p>
-              </div>
-            </article>
-
-            <article class="engine-card featured">
-              <div class="engine-media">
-                <video
+                  id="theater-video"
                   src="./assets/motor5_admision_uni.mp4"
                   poster="./assets/motor5_admision_uni.jpg"
                   controls
@@ -217,151 +213,242 @@
                   preload="metadata"
                 ></video>
               </div>
-              <div class="engine-body">
-                <div class="badges">
-                  <span class="badge gold">Motor 5</span>
-                  <span class="badge cyan">Destacado Admisión</span>
+              <div class="stage-details">
+                <div class="stage-chips">
+                  <span id="stage-badge" class="chip chip-brass">Motor 5 · Destacado</span>
+                  <span id="stage-formats" class="chip">9:16 · 16:9</span>
                 </div>
-                <h3>Solucionario de Admisión Vivid</h3>
-                <p>Enunciado y gráficos gigantes al inicio para que el alumno pause y resuelva, acoplándose arriba al iniciar la solución.</p>
-              </div>
-            </article>
-
-            <article class="engine-card">
-              <div class="engine-media">
-                <video
-                  src="./assets/motor6_microclase.mp4"
-                  poster="./assets/motor6_microclase.jpg"
-                  controls
-                  playsinline
-                  preload="metadata"
-                ></video>
-              </div>
-              <div class="engine-body">
-                <div class="badges">
-                  <span class="badge gold">Motor 6</span>
-                  <span class="badge">9:16 · 16:9</span>
+                <h3 id="stage-title">Solucionario de Admisión Vivid</h3>
+                <p id="stage-desc">
+                  Resuelve problemas reales de examen (como UNI o San Marcos). Si el problema combina gráfico y texto, lo reconstruye en gigante al inicio para que el alumno pause y resuelva, y luego lo acopla arriba mientras anima la solución.
+                </p>
+                <ul id="stage-points" class="stage-list">
+                  <li>Verificación matemática previa con SymPy</li>
+                  <li>Reloj circular 3-2-1 sin tapar el enunciado</li>
+                  <li>Subtítulos cinéticos + clave verificada al cierre</li>
+                </ul>
+                <div class="stage-ai">
+                  <span>Compatible con:</span>
+                  <strong id="stage-ai">Antigravity Free · GitHub Copilot Free</strong>
                 </div>
-                <h3>Micro-Clases Guiadas</h3>
-                <p>Lecciones conceptuales claras de física, química o matemáticas a partir de una tabla simple de pasos y pregunta de simulacro.</p>
               </div>
-            </article>
+            </div>
           </div>
         </div>
       </section>
 
-      <!-- CÓMO FUNCIONA EN 3 PASOS -->
-      <section id="como-funciona" class="section section-alt">
-        <div class="container">
-          <div class="section-head">
-            <span class="eyebrow">Pensado para docentes sin experiencia en código</span>
-            <h2>Tu estudio visual en <code>localhost</code> listo en 3 pasos</h2>
-          </div>
-          <div class="steps-grid">
-            <div class="step-card">
-              <span class="step-num">01</span>
-              <h3>Doble clic para instalar</h3>
-              <p>Ejecutas <code>1-Instalar-Taller.bat</code> una sola vez. Configura Manim, LaTeX, Edge TTS, FFmpeg y conecta automáticamente Antigravity y GitHub Copilot.</p>
-            </div>
-            <div class="step-card">
-              <span class="step-num">02</span>
-              <h3>Abre tu panel visual</h3>
-              <p>Con <code>2-Abrir-Estudio.bat</code> entras a una pantalla web clara en tu navegador. Eliges el motor, el formato (9:16, 16:9 o 1:1) y tu tema.</p>
-            </div>
-            <div class="step-card">
-              <span class="step-num">03</span>
-              <h3>Publica en todas tus redes</h3>
-              <p>Marca TikTok, Instagram, YouTube o Facebook (o todas). Obtienes video MP4, subtítulos SRT, portada lista y copys optimizados con un clic.</p>
-            </div>
-          </div>
+      <!-- ASYMMETRIC BENTO: POR QUÉ NO ES UN CURSO GENÉRICO -->
+      <section id="diferencia" class="section wrap reveal">
+        <div class="section-head">
+          <h2>Por qué este taller vale cada dólar</h2>
+          <p>No te entregamos diapositivas ni prompts sueltos. Recibes ingeniería afinada en decenas de videos reales publicados.</p>
+        </div>
 
-          <div class="ai-strip">
-            <span class="ai-label">Compatible con la IA que prefieras:</span>
-            <span class="pill">Antigravity Free</span>
-            <span class="pill">GitHub Copilot Free</span>
-            <span class="pill">Ollama (Llama / Qwen)</span>
-            <span class="pill">OpenRouter :free</span>
-            <span class="pill">ChatGPT / Gemini Web</span>
+        <div class="bento">
+          <!-- Big Hero Bento 1 -->
+          <article class="b-card b-span-2 b-tall spotlight">
+            <img src="./assets/art_prism.jpg" alt="" class="b-art" />
+            <div class="b-veil"></div>
+            <div class="b-body">
+              <span class="chip chip-mint">Cero alucinaciones</span>
+              <h3>Precisión de pizarra real: SymPy verifica cada número antes de animar</h3>
+              <p>
+                Las herramientas genéricas de video escriben signos falsos, truncan fracciones y cambian respuestas a mitad de escena. Nuestros motores validan la matemática en Python y dibujan cada fórmula con LaTeX vectorial nítido.
+              </p>
+            </div>
+          </article>
+
+          <!-- Bento 2 -->
+          <article class="b-card spotlight">
+            <img src="./assets/art_spiral.jpg" alt="" class="b-art" />
+            <div class="b-veil"></div>
+            <div class="b-body">
+              <span class="chip chip-brass">Retención real</span>
+              <h3>Pausas pedagógicas y zonas seguras 9:16</h3>
+              <p>
+                Tipografía legible en celular, aire limpio lejos de los botones de TikTok/Reels, ejemplos múltiples sin apuros y retos finales A/B/C/D que disparan comentarios.
+              </p>
+            </div>
+          </article>
+
+          <!-- Bento 3 -->
+          <article class="b-card spotlight">
+            <img src="./assets/art_desk.jpg" alt="" class="b-art" />
+            <div class="b-veil dark-strong"></div>
+            <div class="b-body">
+              <span class="chip">Redes + Portadas</span>
+              <h3>Copys y portadas para 4 redes desde un clic</h3>
+              <p>
+                Marca TikTok, Instagram, YouTube o Facebook (o todas). Obtienes textos en Unicode limpio y portadas en tres vías: automática local, Google Flow o prompt sin texto para ChatGPT y Gemini.
+              </p>
+            </div>
+          </article>
+
+          <!-- Wide Bento 4 -->
+          <article class="b-card b-span-2 spotlight">
+            <div class="b-split">
+              <div class="b-body">
+                <span class="chip chip-brass">Sin atarte a pagos mensuales</span>
+                <h3>Funciona con la IA gratuita que tú prefieras</h3>
+                <p>
+                  El instalador conecta automáticamente el servidor MCP con <strong>Antigravity Free</strong> y <strong>GitHub Copilot Free</strong>. Si prefieres no usar editores de código, el panel web trabaja con <strong>Ollama local</strong> (Llama/Qwen), <strong>OpenRouter :free</strong> o copiando y pegando desde ChatGPT y Gemini.
+                </p>
+              </div>
+              <div class="ai-matrix">
+                <div class="ai-node"><span>Antigravity</span><small>Free · Flujo completo</small></div>
+                <div class="ai-node"><span>Copilot</span><small>Free · MCP local</small></div>
+                <div class="ai-node"><span>Ollama</span><small>100 % offline</small></div>
+                <div class="ai-node"><span>ChatGPT / Gemini</span><small>Copiar & pegar JSON</small></div>
+              </div>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- HISTORIA / ENFOQUE DOCENTE -->
+      <section class="section wrap reveal">
+        <div class="story-card spotlight">
+          <div class="story-media">
+            <img src="./assets/art_professor.jpg" alt="Docente de Matemáticas y Ciencias en biblioteca" />
+            <div class="story-fade"></div>
+          </div>
+          <div class="story-copy">
+            <span class="chip chip-brass">Pensado para docentes, no solo programadores</span>
+            <h2>Diseñado para que entres con doble clic, sin pelearte con la terminal.</h2>
+            <p>
+              Si eres profesor de matemáticas, física o química, no deberías perder la tarde peleando con Python ni editando subtítulos uno por uno. En este taller dejamos toda la potencia escondida detrás de un panel visual limpio en tu navegador.
+            </p>
+            <div class="flow-steps" id="flujo">
+              <div class="f-step">
+                <b>01</b>
+                <div>
+                  <strong>1-Instalar-Taller.bat</strong>
+                  <span>Configura Manim, LaTeX, FFmpeg, Edge TTS y auto-conecta tus IAs gratuitas.</span>
+                </div>
+              </div>
+              <div class="f-step">
+                <b>02</b>
+                <div>
+                  <strong>2-Abrir-Estudio.bat</strong>
+                  <span>Abre tu estudio web local con los 6 motores, sin Supabase ni bases de datos.</span>
+                </div>
+              </div>
+              <div class="f-step">
+                <b>03</b>
+                <div>
+                  <strong>Exporta y publica</strong>
+                  <span>Video MP4 en 9:16 / 16:9 / 1:1, subtítulos SRT, portada PNG y copys listos.</span>
+                </div>
+              </div>
+            </div>
           </div>
         </div>
       </section>
 
-      <!-- QUÉ INCLUYE -->
-      <section id="incluye" class="section">
-        <div class="container includes-grid">
-          <div>
-            <span class="eyebrow">Todo en un solo paquete</span>
-            <h2>Qué recibes al unirte al taller</h2>
-            <ul class="check-list">
-              <li><strong>Instalador 1 clic + Panel Visual Local</strong> (cero consolas complicadas ni bases de datos).</li>
-              <li><strong>Los 6 Motores calibrados</strong> con reglas anti-solapamiento, tipografía móvil y zonas seguras 9:16.</li>
-              <li><strong>Generador automático de copys</strong> para TikTok, Instagram, YouTube y Facebook (individual o todos).</li>
-              <li><strong>Creador de portadas con 3 alternativas:</strong> automática en local (PNG), Antigravity / Google Flow, y prompt sin texto para ChatGPT/Gemini.</li>
-              <li><strong>Sesión práctica guiada en vivo</strong> + acompañamiento para dejar todo funcionando en tu PC.</li>
-              <li><strong>Skills y servidor MCP listos</strong> para conectar con Antigravity o GitHub Copilot Free.</li>
+      <!-- OFERTA + BORDER BEAM -->
+      <section id="inscripcion" class="section wrap reveal">
+        <div class="offer-shell">
+          <div class="offer-left">
+            <h2>Todo lo que te llevas en el taller en vivo</h2>
+            <p class="offer-sub">
+              Un paquete cerrado, perfeccionado y listo para producir contenido educativo de nivel estudio desde tu PC Windows.
+            </p>
+            <ul class="include-list">
+              <li>Los <strong>6 motores calibrados</strong> con código limpio y guías de uso por formato.</li>
+              <li><strong>Panel visual en <code>localhost</code></strong> con vista previa de demos, casillas por red y generador de portadas.</li>
+              <li><strong>Instalador automático (<code>.bat</code>)</strong> + conexión MCP para Antigravity y GitHub Copilot Free.</li>
+              <li><strong>Plantillas de prompts sin errores</strong> para generar guiones JSON y fondos 2K sin texto deformado.</li>
+              <li><strong>Sesión práctica guiada</strong> para dejar tu computadora produciendo el mismo día.</li>
+              <li><strong>Soporte directo</strong> para resolver cualquier duda de instalación o renderizado.</li>
             </ul>
           </div>
-          <div class="offer-card" id="inscripcion">
-            <span class="offer-tag">Edición Especial Docentes · Cupos Limitados</span>
-            <h3>Taller Privado: Fábrica de Videos de Matemáticas y Ciencias</h3>
-            <p class="price">
-              <span class="currency">$</span><span id="offer-price">97</span>
-              <small>USD · pago único (actualiza aquí tu precio)</small>
-            </p>
-            <p class="offer-note">
-              Sin mensualidades de software: los motores corren en tu propia computadora Windows y
-              puedes usar IAs gratuitas.
-            </p>
-            <a
-              class="btn btn-lg btn-gold btn-block"
-              href="https://wa.me/51940713709?text=Hola%2C%20quiero%20reservar%20mi%20cupo%20en%20el%20Taller%20de%20Videos%20de%20Matem%C3%A1ticas%20y%20Ciencias"
-              target="_blank"
-              rel="noopener noreferrer"
-            >
-              Reservar mi cupo por WhatsApp (+51 940 713 709)
-            </a>
-            <a class="btn btn-lg btn-outline btn-block" href="#motores">
-              Revisar los 6 ejemplos primero
-            </a>
-            <small class="placeholder-tip">
-              Atención directa por WhatsApp: <strong>+51 940 713 709</strong> · Cupos limitados por cohorte.
-            </small>
+
+          <div class="beam-wrapper">
+            <div class="offer-box">
+              <span class="chip chip-mint">Inscripciones abiertas · Cupos limitados</span>
+              <h3>Taller Privado Video Generator</h3>
+              <div class="price-row">
+                <span class="curr">$</span>
+                <span class="amount" id="offer-price">97</span>
+                <span class="term">USD · pago único</span>
+              </div>
+              <p class="price-note">
+                Sin mensualidades de software: todo corre localmente en tu computadora y funciona con IAs gratuitas.
+              </p>
+              <a
+                class="btn btn-brass btn-full"
+                href="https://wa.me/51940713709?text=Hola%2C%20quiero%20reservar%20mi%20cupo%20en%20el%20Taller%20Video%20Generator%20de%20Matem%C3%A1ticas%20y%20Ciencias"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                Reservar mi cupo por WhatsApp
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+              </a>
+              <div class="contact-line">
+                <span>Atención directa:</span>
+                <strong>+51 940 713 709</strong>
+              </div>
+            </div>
           </div>
         </div>
       </section>
 
       <!-- FAQ -->
-      <section id="faq" class="section section-alt">
-        <div class="container faq-wrap">
-          <div class="section-head">
-            <span class="eyebrow">Preguntas frecuentes</span>
-            <h2>Todo lo que necesitas saber antes de entrar</h2>
-          </div>
+      <section id="faq" class="section wrap faq-section reveal">
+        <div class="section-head">
+          <h2>Preguntas frecuentes</h2>
+        </div>
+        <div class="faq-list">
           <details open>
-            <summary>¿Necesito saber programar para usarlo?</summary>
-            <p>No. La instalación se ejecuta con <code>1-Instalar-Taller.bat</code> y el uso diario ocurre desde una pantalla web clara en tu navegador (<code>2-Abrir-Estudio.bat</code>), eligiendo tarjetas y casillas.</p>
+            <summary>¿Necesito saber programar para aprovechar los 6 motores?</summary>
+            <p>No. Todo arranca con dos archivos de doble clic (<code>1-Instalar-Taller.bat</code> y <code>2-Abrir-Estudio.bat</code>) y se opera desde una interfaz web clara eligiendo tarjetas, formatos y casillas.</p>
           </details>
           <details>
-            <summary>¿Tengo que pagar suscripciones de ChatGPT o APIs?</summary>
-            <p>No es obligatorio. Puedes trabajar con modelos gratuitos en OpenRouter, Ollama local (Llama/Qwen), Antigravity Free, GitHub Copilot Free o copiando y pegando desde ChatGPT/Gemini gratis.</p>
+            <summary>¿Tengo que pagar ChatGPT Plus o APIs en dólares?</summary>
+            <p>No. Puedes producir videos con herramientas gratuitas: Ollama local (Llama/Qwen), modelos <code>:free</code> de OpenRouter, Antigravity Free, GitHub Copilot Free o copiando y pegando desde ChatGPT y Gemini web.</p>
           </details>
           <details>
-            <summary>¿Cómo protege este taller las fórmulas y gráficos matemáticos?</summary>
-            <p>Las fórmulas se renderizan con LaTeX real y ManimCE, y los pasos numéricos se verifican con SymPy. En los prompts de portada indicamos explícitamente no dibujar texto para que los títulos nunca salgan deformados.</p>
+            <summary>¿Cómo evitan que las fórmulas salgan borrosas o con errores?</summary>
+            <p>Las ecuaciones nunca se dibujan como imagen de IA: se renderizan vectorialmente con LaTeX y ManimCE, y los resultados numéricos se verifican con SymPy antes de generar el video.</p>
           </details>
           <details>
-            <summary>¿Qué necesito en mi computadora?</summary>
-            <p>Windows 10/11 con conexión a Internet para la voz neural Edge TTS y las herramientas gratuitas Node.js, Python, FFmpeg y MiKTeX (el instalador te verifica y guía paso a paso).</p>
+            <summary>¿Qué computadora necesito?</summary>
+            <p>Windows 10 u 11 con conexión a Internet para la voz neural Edge TTS y las herramientas gratuitas Node.js, Python, FFmpeg y MiKTeX (el instalador verifica qué tienes y qué falta).</p>
           </details>
         </div>
       </section>
     </main>
 
     <footer class="footer">
-      <div class="container footer-inner">
-        <span>© 2026 Sistema Zénit · <a href="../">talleres.sistemazenit.com</a></span>
-        <a href="#inicio">Volver arriba ↑</a>
+      <div class="wrap footer-row">
+        <div class="footer-brand">
+          <strong>Sistema Zénit</strong>
+          <span>talleres.sistemazenit.com/video-generator</span>
+        </div>
+        <div class="footer-links">
+          <a href="../">Todos los talleres</a>
+          <a href="https://wa.me/51940713709" target="_blank" rel="noopener noreferrer">WhatsApp +51 940 713 709</a>
+          <a href="#inicio">Volver arriba ↑</a>
+        </div>
       </div>
     </footer>
+
+    <!-- STICKY MOBILE CTA -->
+    <div class="mobile-bar">
+      <div class="m-price">
+        <strong>$97 USD</strong>
+        <span>Pago único</span>
+      </div>
+      <a
+        href="https://wa.me/51940713709?text=Hola%2C%20quiero%20reservar%20mi%20cupo%20en%20el%20Taller%20Video%20Generator"
+        target="_blank"
+        rel="noopener noreferrer"
+        class="btn btn-brass btn-sm"
+      >
+        Reservar por WhatsApp
+      </a>
+    </div>
+
+    <script src="./app.js"></script>
   </body>
 </html>

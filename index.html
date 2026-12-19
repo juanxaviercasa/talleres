@@ -3,125 +3,207 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Talleres · Sistema Zénit</title>
+    <title>Talleres · Sistema Zénit — Ingeniería visual para docentes de Matemáticas y Ciencias</title>
     <meta
       name="description"
-      content="Catálogo oficial de talleres prácticos de Sistema Zénit para docentes y creadores de contenido de Matemáticas y Ciencias con IA."
+      content="Catálogo oficial de talleres prácticos de Sistema Zénit para docentes y creadores de Matemáticas y Ciencias. Motores calibrados con SymPy, LaTeX, ManimCE e IA."
     />
     <meta property="og:title" content="Talleres · Sistema Zénit" />
-    <meta
-      property="og:description"
-      content="Accede a nuestros talleres especializados en creación de videos, automatización e IA educativa."
-    />
+    <meta property="og:description" content="Fábricas locales de video, automatización y recursos visuales calibrados para Matemáticas y Ciencias." />
+    <meta property="og:image" content="https://talleres.sistemazenit.com/assets/art_globe.jpg" />
     <meta property="og:url" content="https://talleres.sistemazenit.com/" />
     <meta property="og:type" content="website" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
-      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap"
+      href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap"
       rel="stylesheet"
     />
     <link rel="stylesheet" href="./styles.css" />
   </head>
   <body>
-    <div class="bg-glow bg-glow-a"></div>
-    <div class="bg-glow bg-glow-b"></div>
+    <div class="grain" aria-hidden="true"></div>
+    <div class="grid-veil" aria-hidden="true"></div>
 
-    <header class="topbar">
-      <div class="container nav-inner">
+    <header class="nav">
+      <div class="wrap nav-row">
         <a href="./" class="brand">
-          <span class="brand-mark">∑</span>
-          <span class="brand-text">
+          <span class="brand-glyph" aria-hidden="true">∑</span>
+          <span class="brand-copy">
             <strong>Sistema Zénit</strong>
-            <small>talleres.sistemazenit.com</small>
+            <span>talleres.sistemazenit.com</span>
           </span>
         </a>
-        <a href="./video-generator/" class="btn btn-sm btn-gold">Ver taller activo</a>
+        <div class="nav-right">
+          <a href="#catalogo" class="nav-link">Catálogo</a>
+          <a href="./video-generator/" class="cta-pill">Abrir Video Generator</a>
+        </div>
       </div>
     </header>
 
-    <main class="container main">
-      <section class="hero">
-        <span class="eyebrow">Academia práctica para docentes y creadores</span>
-        <h1>
-          Talleres especializados en <span class="gold">IA</span>,
-          <span class="cyan">Matemáticas</span> y Ciencias
-        </h1>
-        <p class="lead">
-          Elige el taller que necesitas. Todos están diseñados para funcionar paso a paso,
-          sin código complicado y con resultados listos para publicar o usar en clase.
-        </p>
+    <main>
+      <!-- EDITORIAL HERO WITH FULL ARTWORK BACKDROP -->
+      <section class="hub-hero">
+        <div class="hero-art" aria-hidden="true">
+          <img src="./assets/art_globe.jpg" alt="" class="art-img" />
+          <div class="art-scrim"></div>
+        </div>
+        <div class="wrap hero-inner">
+          <div class="hero-left">
+            <span class="kicker">Academia de precisión para docentes y creadores</span>
+            <h1>
+              Donde la <em>exactitud</em> matemática se convierte en impacto visual.
+            </h1>
+            <p class="hero-lead">
+              Programas prácticos diseñados desde el código real: sin trucos vacíos ni herramientas genéricas que deforman ecuaciones. Cada taller te entrega motores probados listos para correr en tu propia computadora.
+            </p>
+            <div class="hero-actions">
+              <a href="./video-generator/" class="btn btn-brass">
+                Explorar Taller Video Generator
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+              </a>
+              <a href="#catalogo" class="btn btn-ghost">Ver próximos talleres</a>
+            </div>
+          </div>
+
+          <div class="hero-right">
+            <a href="./video-generator/" class="portal-preview spotlight">
+              <img src="./assets/art_astrolabe.jpg" alt="Astrolabio trigonométrico de Sistema Zénit" />
+              <div class="portal-overlay">
+                <span class="live-dot"><i></i>Inscripciones abiertas</span>
+                <div class="portal-meta">
+                  <small>Programa destacado</small>
+                  <strong>Video Generator · 6 Motores</strong>
+                  <span>SymPy · LaTeX · ManimCE · Edge TTS</span>
+                </div>
+              </div>
+            </a>
+          </div>
+        </div>
       </section>
 
-      <section class="catalog" aria-label="Catálogo de talleres">
-        <!-- Taller Activo 1 -->
-        <article class="card featured">
-          <div class="card-media">
-            <img
-              src="./video-generator/assets/motor5_admision_uni.jpg"
-              alt="Taller Video Generator — 6 Motores Locales de Matemáticas y Ciencias"
-              loading="eager"
-            />
-            <span class="status live">● Inscripciones abiertas</span>
-          </div>
-          <div class="card-body">
-            <div class="tags">
-              <span class="tag gold">6 Motores Locales</span>
-              <span class="tag cyan">9:16 · 16:9 · 1:1</span>
-              <span class="tag">IA Gratuita</span>
-            </div>
-            <h2>Video Generator: Fábrica de Videos de Matemáticas y Ciencias</h2>
-            <p>
-              Instala y domina los 6 motores calibrados con SymPy, LaTeX, ManimCE y Edge TTS.
-              Incluye panel visual en <code>localhost</code>, copys automáticos para 4 redes y
-              creador de portadas sin errores.
-            </p>
-            <div class="card-footer">
-              <span class="route">/video-generator</span>
-              <a href="./video-generator/" class="btn btn-gold">Ver demos e inscribirme →</a>
-            </div>
-          </div>
-        </article>
+      <!-- MARQUEE DE ECOSISTEMA -->
+      <div class="marquee" aria-hidden="true">
+        <div class="marquee-track">
+          <span>ManimCE</span><i></i>
+          <span>LaTeX Vectorial</span><i></i>
+          <span>SymPy Verificado</span><i></i>
+          <span>Edge TTS Neural</span><i></i>
+          <span>Google Flow 2K</span><i></i>
+          <span>HyperFrames</span><i></i>
+          <span>Antigravity Free</span><i></i>
+          <span>GitHub Copilot Free</span><i></i>
+          <span>Ollama Llama / Qwen</span><i></i>
+          <span>OpenRouter Free</span><i></i>
+          <span>ManimCE</span><i></i>
+          <span>LaTeX Vectorial</span><i></i>
+          <span>SymPy Verificado</span><i></i>
+          <span>Edge TTS Neural</span><i></i>
+          <span>Google Flow 2K</span><i></i>
+          <span>HyperFrames</span><i></i>
+          <span>Antigravity Free</span><i></i>
+          <span>GitHub Copilot Free</span><i></i>
+          <span>Ollama Llama / Qwen</span><i></i>
+          <span>OpenRouter Free</span><i></i>
+        </div>
+      </div>
 
-        <!-- Próximos talleres (plantillas listas para expandir) -->
-        <article class="card coming">
-          <div class="card-body">
-            <span class="status soon">Próximamente</span>
-            <h3>Automatización Docente con IA y Recursos Interactivos</h3>
-            <p>
-              Espacio reservado para tu siguiente taller en
-              <code>talleres.sistemazenit.com/</code>. Duplica una carpeta para publicarlo sin
-              tocar el dominio.
-            </p>
-            <div class="card-footer">
-              <span class="route">/pronto</span>
-              <span class="muted-link">En preparación</span>
-            </div>
-          </div>
-        </article>
+      <!-- CATÁLOGO ASIMÉTRICO BENTO -->
+      <section id="catalogo" class="wrap catalog-section">
+        <div class="section-intro">
+          <h2>Talleres del ecosistema</h2>
+          <p>Un solo enlace para todos nuestros laboratorios especializados. Cada programa vive en su propia ruta.</p>
+        </div>
 
-        <article class="card coming">
-          <div class="card-body">
-            <span class="status soon">Próximamente</span>
-            <h3>Simuladores y Guías Visuales para Clase y Admisión</h3>
-            <p>
-              Segundo espacio listo para publicar un nuevo programa especializado bajo el mismo
-              subdominio y enlace de biografía.
-            </p>
-            <div class="card-footer">
-              <span class="route">/pronto</span>
-              <span class="muted-link">En preparación</span>
+        <div class="bento-hub">
+          <!-- Featured Main Program -->
+          <article class="bento-card bento-featured spotlight">
+            <div class="bento-media">
+              <img src="./video-generator/assets/motor5_admision_uni.jpg" alt="Demostración del taller Video Generator" />
+              <div class="bento-media-fade"></div>
+              <span class="live-dot"><i></i>Disponible ahora</span>
             </div>
-          </div>
-        </article>
+            <div class="bento-content">
+              <span class="path-tag">/video-generator</span>
+              <h3>Video Generator: 6 Motores Locales para Matemáticas y Ciencias</h3>
+              <p>
+                Instala en dos clics tu propio estudio web en <code>localhost</code> con seis motores calibrados: Pizarra Adaptativa, JSON sin API Keys, Clonador Viral, Mini-Doc Königsberg, Solucionario de Admisión Vivid y Micro-Clases Guiadas.
+              </p>
+              <div class="spec-row">
+                <span>9:16 · 16:9 · 1:1</span>
+                <span>Copys para 4 redes</span>
+                <span>Portadas 3 vías</span>
+                <span>Compatible IA gratis</span>
+              </div>
+              <div class="bento-cta-row">
+                <a href="./video-generator/" class="btn btn-brass">
+                  Ver las 6 demos y reservar cupo
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Upcoming Slot 1 -->
+          <article class="bento-card bento-upcoming spotlight">
+            <div class="upcoming-art">
+              <img src="./assets/art_polyhedron.jpg" alt="" />
+              <div class="upcoming-fade"></div>
+            </div>
+            <div class="bento-content">
+              <span class="soon-badge">En producción</span>
+              <h3>Simuladores Interactivos para Aulas Virtuales</h3>
+              <p>Incrusta herramientas matemáticas reales con parámetros en vivo dentro de tu web o LMS sin programar desde cero.</p>
+              <span class="path-tag dim">Próxima ruta en talleres.sistemazenit.com</span>
+            </div>
+          </article>
+
+          <!-- Upcoming Slot 2 -->
+          <article class="bento-card bento-upcoming spotlight">
+            <div class="upcoming-art">
+              <img src="./assets/art_prism.jpg" alt="" />
+              <div class="upcoming-fade"></div>
+            </div>
+            <div class="bento-content">
+              <span class="soon-badge">Lista de espera</span>
+              <h3>Automatización de Guías, Exámenes y Recursos Visuales</h3>
+              <p>Flujos deterministas con IA para docentes que preparan separatas, solucionarios impresos y material de admisión.</p>
+              <a
+                href="https://wa.me/51940713709?text=Hola%2C%20quiero%20enterarme%20cuando%20abran%20los%20pr%C3%B3ximos%20talleres%20de%20Sistema%20Z%C3%A9nit"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="text-link"
+              >
+                Avísame por WhatsApp →
+              </a>
+            </div>
+          </article>
+        </div>
       </section>
     </main>
 
     <footer class="footer">
-      <div class="container footer-inner">
-        <span>© 2026 Sistema Zénit · Talleres Especializados</span>
-        <a href="https://sistemazenit.com" target="_blank" rel="noopener noreferrer">sistemazenit.com</a>
+      <div class="wrap footer-row">
+        <div class="footer-brand">
+          <strong>Sistema Zénit</strong>
+          <span>Talleres de Ingeniería Visual para Docentes</span>
+        </div>
+        <div class="footer-links">
+          <a href="./video-generator/">Video Generator</a>
+          <a href="https://wa.me/51940713709" target="_blank" rel="noopener noreferrer">WhatsApp +51 940 713 709</a>
+          <a href="https://sistemazenit.com" target="_blank" rel="noopener noreferrer">sistemazenit.com</a>
+        </div>
       </div>
     </footer>
+
+    <script>
+      document.querySelectorAll('.spotlight').forEach((card) => {
+        card.addEventListener('pointermove', (e) => {
+          const rect = card.getBoundingClientRect();
+          card.style.setProperty('--mx', `${e.clientX - rect.left}px`);
+          card.style.setProperty('--my', `${e.clientY - rect.top}px`);
+        });
+      });
+    </script>
   </body>
 </html>
