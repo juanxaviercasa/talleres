@@ -543,3 +543,39 @@
   );
   document.querySelectorAll('.reveal').forEach((el) => observer.observe(el));
 })();
+
+/* ------------------------------------------------------------
+   8. INTERACTIVE ORDER BUMPS (DYNAMIC TOTAL + WHATSAPP +51)
+------------------------------------------------------------ */
+(function initOrderBumps() {
+  const checks = document.querySelectorAll('.bump-check');
+  const totalEl = document.getElementById('offer-total-num');
+  const waBtn = document.getElementById('offer-wa-btn');
+  if (!checks.length || !totalEl || !waBtn) return;
+
+  const BASE_PRICE = 97;
+  const WA_PHONE = '51940713709';
+
+  function updateOffer() {
+    let total = BASE_PRICE;
+    const extras = [];
+    checks.forEach((cb) => {
+      if (cb.checked) {
+        total += Number(cb.dataset.price || 0);
+        if (cb.dataset.name) extras.push(cb.dataset.name);
+      }
+    });
+
+    totalEl.textContent = String(total);
+    waBtn.textContent = `Reservar por WhatsApp ($${total} USD)`;
+
+    const extraText = extras.length
+      ? ` + complementos: ${extras.join(' y ')}`
+      : '';
+    const msg = `🎬 Hola Xavier, quiero reservar mi cupo en el Taller Video Generator${extraText} (Total: $${total} USD) 🚀`;
+    waBtn.href = `https://wa.me/${WA_PHONE}?text=${encodeURIComponent(msg)}`;
+  }
+
+  checks.forEach((cb) => cb.addEventListener('change', updateOffer));
+  updateOffer();
+})();

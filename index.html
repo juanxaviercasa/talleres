@@ -3,15 +3,15 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Talleres Sistema Zénit · Matemáticas, Ciencias e IA</title>
+    <title>Talleres Sistema Zénit · IA Aplicada para Docentes y Creadores</title>
     <meta
       name="description"
-      content="Catálogo de talleres prácticos de Sistema Zénit para docentes y creadores de Matemáticas y Ciencias."
+      content="Catálogo oficial de talleres prácticos de Sistema Zénit: creación de videos educativos, páginas web con IA (Taller Fénix) y laboratorios interactivos."
     />
     <link rel="icon" type="image/png" href="./favicon.png" />
-    <meta property="og:title" content="Talleres Sistema Zénit" />
-    <meta property="og:description" content="Motores verificados, simuladores y automatización para docentes de Matemáticas y Ciencias." />
-    <meta property="og:image" content="https://talleres.sistemazenit.com/assets/art_astrolabe.jpg" />
+    <meta property="og:title" content="Talleres Sistema Zénit · IA Aplicada en Educación" />
+    <meta property="og:description" content="Explora nuestros talleres prácticos de inteligencia artificial para docentes, educadores y creadores." />
+    <meta property="og:image" content="https://talleres.sistemazenit.com/assets/logo_zenit_talleres.png" />
     <meta property="og:url" content="https://talleres.sistemazenit.com/" />
     <meta property="og:type" content="website" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -35,9 +35,17 @@
         </a>
         <div class="nav-items">
           <a href="#catalogo" class="nav-link">Talleres</a>
-          <a href="https://chat.whatsapp.com/J9ajI9GZeyw3DO4IpidKSg?s=cl&p=i&iam=2" target="_blank" rel="noopener noreferrer" class="nav-link">Comunidad</a>
+          <a href="#ecosistema" class="nav-link">Ecosistema</a>
+          <a href="https://sistemazenit.com/" target="_blank" rel="noopener noreferrer" class="nav-link">Portal</a>
         </div>
-        <a href="./video-generator/" class="nav-cta">Video Generator</a>
+        <a
+          href="https://wa.me/51940713709?text=%F0%9F%91%8B%20Hola%20Xavier%2C%20vengo%20de%20talleres.sistemazenit.com%20y%20quiero%20informaci%C3%B3n%20sobre%20los%20talleres%20de%20IA%20%F0%9F%9A%80"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="nav-cta"
+        >
+          WhatsApp
+        </a>
       </nav>
     </header>
 
@@ -45,93 +53,229 @@
       <section class="hero">
         <canvas id="hub-canvas" class="hero-canvas" aria-hidden="true"></canvas>
         <div class="wrap hero-inner">
-          <span class="kicker">talleres.sistemazenit.com</span>
+          <span class="kicker">talleres.sistemazenit.com · Por Juan Xavier Cabello</span>
           <h1 class="heading-1">
-            Talleres prácticos para<br />
-            enseñar Matemáticas y<br />
-            Ciencias con precisión.
+            Talleres prácticos de IA<br />
+            para docentes, creadores<br />
+            y proyectos educativos.
           </h1>
           <p class="hero-sub">
-            Un solo enlace para todos nuestros laboratorios especializados. Cada programa entrega herramientas verificadas listas para correr en tu computadora sin depender de IAs genéricas.
+            Aprende paso a paso a construir tus propias herramientas reales —desde motores locales de video educativo hasta páginas web y simuladores publicados gratis— sin depender de agencias ni suscripciones caras.
           </p>
           <div class="hero-actions">
-            <a href="./video-generator/" class="btn btn-primary">Abrir taller Video Generator</a>
+            <a href="#catalogo" class="btn btn-primary">Explorar talleres</a>
             <a
-              href="https://chat.whatsapp.com/J9ajI9GZeyw3DO4IpidKSg?s=cl&p=i&iam=2"
+              href="https://wa.me/51940713709?text=%F0%9F%91%8B%20Hola%20Xavier%2C%20quiero%20saber%20qu%C3%A9%20taller%20de%20Sistema%20Z%C3%A9nit%20se%20adapta%20mejor%20a%20lo%20que%20necesito%20%F0%9F%8E%AF"
               target="_blank"
               rel="noopener noreferrer"
               class="btn btn-secondary"
             >
-              Unirme al grupo de WhatsApp
+              Consultar por WhatsApp
             </a>
+          </div>
+          <div class="hero-stats" aria-label="Resumen del ecosistema">
+            <div class="stat">
+              <strong>2</strong>
+              <span>Talleres activos hoy</span>
+            </div>
+            <div class="stat">
+              <strong>6+</strong>
+              <span>Laboratorios en producción</span>
+            </div>
+            <div class="stat">
+              <strong>100%</strong>
+              <span>Práctico y en español</span>
+            </div>
           </div>
         </div>
       </section>
 
+      <!-- PORTFOLIO-STYLE COMPACT WORKSHOP CATALOG -->
       <section id="catalogo" class="wrap catalog">
-        <div class="section-head">
-          <span class="kicker-flat">Catálogo</span>
-          <h2 class="heading-3">Programas disponibles y próximos</h2>
+        <div class="catalog-top">
+          <div class="section-head">
+            <span class="kicker-flat">Catálogo de talleres</span>
+            <h2 class="heading-3">Elige un taller para ver su temario y demos</h2>
+          </div>
+          <div class="filter-tabs" role="tablist" aria-label="Filtrar talleres">
+            <button type="button" class="filter-tab is-active" data-filter="all" role="tab" aria-selected="true">Todos (4)</button>
+            <button type="button" class="filter-tab" data-filter="live" role="tab" aria-selected="false">Disponibles (2)</button>
+            <button type="button" class="filter-tab" data-filter="soon" role="tab" aria-selected="false">Próximamente (2)</button>
+          </div>
         </div>
 
-        <div class="grid">
-          <article class="card featured">
-            <div class="card-media">
-              <img src="./video-generator/assets/motor5_admision_uni.jpg" alt="Demo del taller Video Generator para Matemáticas y Ciencias" />
-              <span class="badge live">Inscripciones abiertas</span>
-            </div>
-            <div class="card-body">
-              <div class="row-chips">
-                <span class="chip gold">6 motores</span>
-                <span class="chip cyan">9:16, 16:9 y 1:1</span>
-                <span class="chip mono">/video-generator</span>
+        <div class="cards-grid" id="catalog-grid">
+          <!-- CARD 1: VIDEO GENERATOR -->
+          <article class="w-card" data-status="live">
+            <a href="./video-generator/" class="w-thumb">
+              <img src="./video-generator/assets/motor5_admision_uni.jpg" alt="Taller Video Generator · 6 Motores Locales" loading="lazy" />
+              <span class="badge live">Disponible</span>
+              <span class="thumb-tag">6 motores · Localhost</span>
+            </a>
+            <div class="w-body">
+              <div class="w-meta">
+                <span class="chip gold">Video Educativo</span>
+                <span class="chip mono">9:16 · 16:9 · 1:1</span>
               </div>
-              <h3 class="heading-4">Video Generator: Fábrica local de videos de Matemáticas y Ciencias</h3>
-              <p>
-                Instala en dos clics tu propio estudio web en <code>localhost</code> con SymPy, LaTeX, ManimCE y Edge TTS. Incluye demos reales, copys automáticos para 4 redes y portadas en tres modos.
+              <h3 class="w-title">
+                <a href="./video-generator/">Video Generator: Fábrica local de videos de Matemáticas y Ciencias</a>
+              </h3>
+              <p class="w-desc">
+                Instala en dos clics tu propio estudio en <code>localhost</code> con SymPy, LaTeX, ManimCE y Edge TTS. Precisión matemática verificada, portadas y copys para 4 redes.
               </p>
-              <div class="card-actions">
-                <a href="./video-generator/" class="btn btn-primary">Ver las 6 demos y reservar</a>
+              <div class="w-foot">
+                <a href="./video-generator/" class="btn btn-primary btn-sm">Ver taller y demos →</a>
                 <a
-                  href="https://wa.me/51940713709?text=Hola%2C%20quiero%20informaci%C3%B3n%20sobre%20el%20Taller%20Video%20Generator"
+                  href="https://wa.me/51940713709?text=%F0%9F%8E%AC%20Hola%20Xavier%2C%20quiero%20informaci%C3%B3n%20sobre%20el%20Taller%20Video%20Generator%20de%20Sistema%20Z%C3%A9nit%20%F0%9F%9A%80"
                   target="_blank"
                   rel="noopener noreferrer"
-                  class="btn btn-secondary"
+                  class="btn btn-ghost btn-sm"
                 >
-                  Consultar por WhatsApp
+                  WhatsApp
                 </a>
               </div>
             </div>
           </article>
 
-          <article class="card upcoming">
-            <img class="bg-art" src="./assets/art_polyhedron.jpg" alt="" loading="lazy" />
-            <div class="bg-veil"></div>
-            <div class="card-body overlay">
-              <span class="badge soon">Próximamente</span>
-              <h3 class="heading-5">Simuladores interactivos para aulas virtuales</h3>
-              <p>Incrusta herramientas matemáticas parametrizables dentro de tu web o plataforma educativa sin programar desde cero.</p>
-              <span class="chip mono">Nueva ruta pronto</span>
+          <!-- CARD 2: TALLER FENIX -->
+          <article class="w-card" data-status="live">
+            <a href="https://xavier.cabellosalirrosas.com/taller-fenix/" target="_blank" rel="noopener noreferrer" class="w-thumb">
+              <img src="./assets/art_astrolabe.jpg" alt="Taller Fénix · Crea tu primera web con IA" loading="lazy" />
+              <span class="badge live">Disponible</span>
+              <span class="thumb-tag">105 min · Hosting $0</span>
+            </a>
+            <div class="w-body">
+              <div class="w-meta">
+                <span class="chip ember">Web &amp; Vibe Coding</span>
+                <span class="chip mono">Cloudflare Pages</span>
+              </div>
+              <h3 class="w-title">
+                <a href="https://xavier.cabellosalirrosas.com/taller-fenix/" target="_blank" rel="noopener noreferrer">Taller Fénix: Crea y publica tu primera web con IA</a>
+              </h3>
+              <p class="w-desc">
+                Construye landings, portafolios y recursos interactivos con prompts en español y publícalos gratis en Cloudflare Pages sin WordPress ni rentas de hosting.
+              </p>
+              <div class="w-foot">
+                <a href="https://xavier.cabellosalirrosas.com/taller-fenix/" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm">Ver Taller Fénix →</a>
+                <a
+                  href="https://wa.me/51940713709?text=%F0%9F%94%A5%20Hola%20Xavier%2C%20quiero%20informaci%C3%B3n%20sobre%20el%20Taller%20F%C3%A9nix%20(Crea%20tu%20primera%20web%20con%20IA)%20%F0%9F%9A%80"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="btn btn-ghost btn-sm"
+                >
+                  WhatsApp
+                </a>
+              </div>
             </div>
           </article>
 
-          <article class="card upcoming">
-            <img class="bg-art" src="./assets/art_prism.jpg" alt="" loading="lazy" />
-            <div class="bg-veil"></div>
-            <div class="card-body overlay">
-              <span class="badge soon">Lista de espera</span>
-              <h3 class="heading-5">Guías, exámenes y solucionarios con IA verificada</h3>
-              <p>Flujos deterministas para docentes que preparan separatas, material de admisión y evaluaciones con precisión simbólica.</p>
-              <a
-                href="https://chat.whatsapp.com/J9ajI9GZeyw3DO4IpidKSg?s=cl&p=i&iam=2"
-                target="_blank"
-                rel="noopener noreferrer"
-                class="text-link"
-              >
-                Unirme al grupo para enterarme
-              </a>
+          <!-- CARD 3: SIMULADORES INTERACTIVOS -->
+          <article class="w-card is-soon" data-status="soon">
+            <div class="w-thumb">
+              <img src="./assets/art_polyhedron.jpg" alt="Taller Simuladores Interactivos para Educación" loading="lazy" />
+              <span class="badge soon">Próximamente</span>
+              <span class="thumb-tag">Labs interactivos</span>
+            </div>
+            <div class="w-body">
+              <div class="w-meta">
+                <span class="chip cyan">STEM &amp; Aulas</span>
+                <span class="chip mono">HTML · Canvas · IA</span>
+              </div>
+              <h3 class="w-title">Simuladores y laboratorios interactivos para tus clases</h3>
+              <p class="w-desc">
+                Crea herramientas visuales donde tus estudiantes mueven variables y comprueban conceptos en vivo, tal como los laboratorios de Sistema Zénit.
+              </p>
+              <div class="w-foot">
+                <a
+                  href="https://wa.me/51940713709?text=%F0%9F%A7%AA%20Hola%20Xavier%2C%20quiero%20entrar%20a%20la%20lista%20de%20espera%20del%20Taller%20de%20Simuladores%20Interactivos%20%E2%9C%A8"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="btn btn-secondary btn-sm"
+                >
+                  Unirme a lista de espera
+                </a>
+              </div>
             </div>
           </article>
+
+          <!-- CARD 4: GUIAS Y SOLUCIONARIOS -->
+          <article class="w-card is-soon" data-status="soon">
+            <div class="w-thumb">
+              <img src="./assets/art_prism.jpg" alt="Taller Guías, Exámenes y Solucionarios con IA" loading="lazy" />
+              <span class="badge soon">Próximamente</span>
+              <span class="thumb-tag">LaTeX + IA</span>
+            </div>
+            <div class="w-body">
+              <div class="w-meta">
+                <span class="chip indigo">Evaluación Docente</span>
+                <span class="chip mono">PDF · SymPy</span>
+              </div>
+              <h3 class="w-title">Guías, exámenes y solucionarios verificados con IA</h3>
+              <p class="w-desc">
+                Automatiza separatas, bancos de preguntas y solucionarios con formato editorial impecable y verificación matemática sin errores de cálculo.
+              </p>
+              <div class="w-foot">
+                <a
+                  href="https://wa.me/51940713709?text=%F0%9F%93%9D%20Hola%20Xavier%2C%20quiero%20entrar%20a%20la%20lista%20de%20espera%20del%20Taller%20de%20Gu%C3%ADas%20y%20Solucionarios%20con%20IA%20%E2%9C%A8"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="btn btn-secondary btn-sm"
+                >
+                  Unirme a lista de espera
+                </a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- LIVE ECOSYSTEM AUTHORITY PROOF -->
+      <section id="ecosistema" class="wrap ecosystem">
+        <div class="section-head">
+          <span class="kicker-flat">Prueba real en producción</span>
+          <h2 class="heading-3">Herramientas construidas con este mismo enfoque</h2>
+          <p class="section-sub">
+            No enseñamos teoría suelta: cada taller nace de sistemas reales que hoy funcionan en producción dentro del ecosistema <strong>Sistema Zénit</strong>.
+          </p>
+        </div>
+
+        <div class="labs-grid">
+          <a href="https://sistemazenit.com/" target="_blank" rel="noopener noreferrer" class="lab-card">
+            <span class="lab-domain">sistemazenit.com</span>
+            <strong>Portal Principal Sistema Zénit</strong>
+            <span>Rutas de estudio, diagnósticos y metodología visual.</span>
+          </a>
+          <a href="https://funciones.sistemazenit.com/" target="_blank" rel="noopener noreferrer" class="lab-card">
+            <span class="lab-domain">funciones.sistemazenit.com</span>
+            <strong>Laboratorio de Funciones</strong>
+            <span>Exploración interactiva de gráficas y comportamiento.</span>
+          </a>
+          <a href="https://solidosgeometricos.sistemazenit.com/" target="_blank" rel="noopener noreferrer" class="lab-card">
+            <span class="lab-domain">solidosgeometricos.sistemazenit.com</span>
+            <strong>Sólidos Geométricos 3D</strong>
+            <span>Visualización espacial para geometría en aula.</span>
+          </a>
+          <a href="https://tablaperiodica.sistemazenit.com/" target="_blank" rel="noopener noreferrer" class="lab-card">
+            <span class="lab-domain">tablaperiodica.sistemazenit.com</span>
+            <strong>Tabla Periódica Interactiva</strong>
+            <span>Propiedades y exploración visual para Ciencias.</span>
+          </a>
+          <a href="https://estadisticaprobabilidades.sistemazenit.com/" target="_blank" rel="noopener noreferrer" class="lab-card">
+            <span class="lab-domain">estadisticaprobabilidades.sistemazenit.com</span>
+            <strong>Estadística y Probabilidades</strong>
+            <span>Simulaciones interactivas de datos y azar.</span>
+          </a>
+          <a href="https://transformacionesgeometricas.sistemazenit.com/" target="_blank" rel="noopener noreferrer" class="lab-card">
+            <span class="lab-domain">transformacionesgeometricas.sistemazenit.com</span>
+            <strong>Transformaciones Geométricas</strong>
+            <span>Rotaciones, traslaciones y simetrías en vivo.</span>
+          </a>
+        </div>
+
+        <div class="ecosystem-foot">
+          <a href="https://xavier.cabellosalirrosas.com/" target="_blank" rel="noopener noreferrer" class="text-link">
+            Ver portafolio completo de 23+ proyectos en xavier.cabellosalirrosas.com →
+          </a>
         </div>
       </section>
     </main>
@@ -141,14 +285,20 @@
         <div class="footer-brand">
           <img src="./assets/logo_zenit_talleres.png" alt="Logo Sistema Zénit" class="footer-logo" width="40" height="40" />
           <div>
-            <strong>Sistema Zénit</strong>
-            <div class="foot-sub">talleres.sistemazenit.com</div>
+            <strong>Sistema Zénit · Talleres</strong>
+            <div class="foot-sub">talleres.sistemazenit.com · Lima, Perú</div>
           </div>
         </div>
         <div class="footer-links">
           <a href="./video-generator/">Video Generator</a>
-          <a href="https://chat.whatsapp.com/J9ajI9GZeyw3DO4IpidKSg?s=cl&p=i&iam=2" target="_blank" rel="noopener noreferrer">Grupo de WhatsApp</a>
-          <a href="https://wa.me/51940713709" target="_blank" rel="noopener noreferrer">WhatsApp +51 940 713 709</a>
+          <a href="https://xavier.cabellosalirrosas.com/taller-fenix/" target="_blank" rel="noopener noreferrer">Taller Fénix</a>
+          <a
+            href="https://wa.me/51940713709?text=%F0%9F%91%8B%20Hola%20Xavier%2C%20te%20escribo%20desde%20talleres.sistemazenit.com%20%F0%9F%9A%80"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            WhatsApp +51 940 713 709
+          </a>
           <a href="https://sistemazenit.com" target="_blank" rel="noopener noreferrer">sistemazenit.com</a>
         </div>
       </div>
@@ -156,6 +306,25 @@
 
     <script>
       (function () {
+        // 1. Category filter tabs
+        const tabs = document.querySelectorAll('.filter-tab');
+        const cards = document.querySelectorAll('#catalog-grid .w-card');
+        tabs.forEach((tab) => {
+          tab.addEventListener('click', () => {
+            const filter = tab.dataset.filter;
+            tabs.forEach((t) => {
+              const active = t === tab;
+              t.classList.toggle('is-active', active);
+              t.setAttribute('aria-selected', active ? 'true' : 'false');
+            });
+            cards.forEach((card) => {
+              const match = filter === 'all' || card.dataset.status === filter;
+              card.style.display = match ? '' : 'none';
+            });
+          });
+        });
+
+        // 2. Subtle ambient Lissajous canvas in hero
         const canvas = document.getElementById('hub-canvas');
         if (!canvas) return;
         const ctx = canvas.getContext('2d');
@@ -171,16 +340,15 @@
         }
         function draw() {
           ctx.clearRect(0, 0, w, h);
-          const cx = w * 0.78;
-          const cy = h * 0.52;
-          const R = Math.min(w, h) * 0.34;
-          ctx.strokeStyle = 'rgba(255,255,255,0.035)';
+          const cx = w * 0.8;
+          const cy = h * 0.5;
+          const R = Math.min(w, h) * 0.32;
+          ctx.strokeStyle = 'rgba(255,255,255,0.032)';
           ctx.lineWidth = 1;
           for (let x = 0; x < w; x += 56) { ctx.beginPath(); ctx.moveTo(x, 0); ctx.lineTo(x, h); ctx.stroke(); }
           for (let y = 0; y < h; y += 56) { ctx.beginPath(); ctx.moveTo(0, y); ctx.lineTo(w, y); ctx.stroke(); }
-          // Lissajous harmonic curve (classic math signature)
-          ctx.strokeStyle = 'rgba(88, 196, 221, 0.42)';
-          ctx.lineWidth = 1.75;
+          ctx.strokeStyle = 'rgba(56, 189, 248, 0.34)';
+          ctx.lineWidth = 1.6;
           ctx.beginPath();
           for (let i = 0; i <= 360; i++) {
             const a = (i / 360) * Math.PI * 2;
@@ -191,11 +359,11 @@
           ctx.stroke();
           const dx = cx + R * Math.sin(3 * t + t);
           const dy = cy + R * 0.78 * Math.sin(2 * t);
-          ctx.fillStyle = '#F5C542';
+          ctx.fillStyle = '#F97316';
           ctx.beginPath();
           ctx.arc(dx, dy, 4.5, 0, Math.PI * 2);
           ctx.fill();
-          if (!reduced) { t += 0.006; requestAnimationFrame(draw); }
+          if (!reduced) { t += 0.005; requestAnimationFrame(draw); }
         }
         resize();
         window.addEventListener('resize', resize);

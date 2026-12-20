@@ -526,7 +526,7 @@ code {
 
 /* Remotion-inspired player stage in Hero (nested radius: 24px outer, 8px pad -> 16px inner) */
 .stage-frame {
-  max-width: 344px;
+  max-width: 280px;
   margin: 0 auto;
   background: var(--surface-2);
   border: 1px solid var(--border-strong);
@@ -1421,4 +1421,70 @@ details p {
     transform: none;
     transition: opacity 250ms linear;
   }
+}
+
+/* Interactive Order Bumps (CRO module) */
+.bumps-box {
+  margin: 18px 0;
+  padding: 14px;
+  border-radius: 14px;
+  background: #101420;
+  border: 1px solid var(--border-strong);
+  display: grid;
+  gap: 10px;
+}
+.bumps-label {
+  font-family: var(--font-mono);
+  font-size: 11px;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: var(--cyan);
+}
+.bump-item {
+  display: grid;
+  grid-template-columns: 18px 1fr auto;
+  gap: 10px;
+  align-items: start;
+  padding: 10px;
+  border-radius: 10px;
+  background: #171c2b;
+  border: 1px solid var(--border);
+  cursor: pointer;
+  transition: border-color 220ms var(--ease), background-color 220ms var(--ease);
+}
+.bump-item:hover {
+  border-color: var(--gold);
+}
+.bump-item:has(.bump-check:checked) {
+  border-color: var(--gold);
+  background: #1d1a10;
+}
+.bump-check {
+  margin-top: 3px;
+  accent-color: var(--gold);
+  width: 16px;
+  height: 16px;
+  cursor: pointer;
+}
+.bump-info {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+.bump-info strong {
+  font-size: 13px;
+  color: var(--ink);
+  font-weight: 600;
+}
+.bump-info small {
+  font-size: 12px;
+  color: var(--muted);
+  line-height: 1.35;
+}
+.bump-price {
+  font-family: var(--font-mono);
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--gold);
+  white-space: nowrap;
 }
